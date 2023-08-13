@@ -1,6 +1,6 @@
 ### Windows
 1. Extract the Downloaded zip file and move the folder to your prefered installation directory (For example `C:\Program Files\MinecraftServerCLI`)
-2. Now go into your search bar and look for `Edit the system environment variables`
+2. Now go into your windows search bar and look for `Edit the system environment variables`
 3. Then click on `Environment Variables...`
 4. Then **double** click the `Path` variable under the `System variables` section
 5. Here click on `New` and paste in your installation path
